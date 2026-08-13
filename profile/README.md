@@ -23,4 +23,8 @@ Projects that already work without us, or whose licence does not allow repackagi
 - "tested" is claimed only with a recorded run and its limits;
 - stars and trend velocity are not an argument.
 
+## Where the write-ups live
+
+Telegram (Russian): **[@truekit_dev](https://t.me/truekit_dev)** — one capability per post: what job it closes, how to wire it into agent work, what was checked and what was not.
+
 Policy: [ATTRIBUTION-AND-LICENSING.md](https://github.com/truekit/.github/blob/main/ATTRIBUTION-AND-LICENSING.md)
